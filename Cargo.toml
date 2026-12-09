@@ -1,6 +1,6 @@
 [package]
 name = "zwire"
-version = "0.3.2"
+version = "0.3.3"
 edition = "2021"
 publish = false
 description = "Native zshrs plugin: the whole zgui automation bus as a shell builtin"

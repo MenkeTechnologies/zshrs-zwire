@@ -105,13 +105,13 @@ checksum = "29666d0abbfad1e3dc4dcf6144730dd3a3ab225bbbdac83319345b1b44ccfc1b"
 
 [[package]]
 name = "znative"
-version = "0.13.45"
+version = "0.13.88"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1be5451e1175fd9d8760ab96404bd99a6373a9282ca91d38a6f065bbaf23d046"
+checksum = "e232edbb348b6a045b93a261a4457f324884f23056430b6dc9c46c6f143761f9"
 
 [[package]]
 name = "zwire"
-version = "0.3.2"
+version = "0.3.3"
 dependencies = [
  "base64",
  "serde_json",
